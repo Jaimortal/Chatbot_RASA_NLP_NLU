@@ -1,0 +1,726 @@
+version: "3.1"
+nlu:
+- intent: greet
+  examples: |
+    - hi
+    - hello
+    - hey there
+    - good morning
+    - good afternoon
+    - good evening
+    - hi there
+    - hello there
+    - hey
+    - greetings
+    - howdy
+    - what's up
+    - yo
+    - hiya
+    - hello po
+    - hi po
+    - good day
+    - kumusta
+    - magandang umaga
+    - magandang hapon
+    - magandang gabi
+    - hello buksu
+    - hi buksu
+    - good morning buksu
+    - hey buksu
+    - hello good day
+    - hi good morning
+    - greetings buksu
+    - hello there buksu
+    - hey good afternoon
+    - helo
+    - hellow
+    - helloo
+    - hiii
+    - heyy
+    - heyyy
+    - wassup
+    - sup
+    - wazzup
+    - musta
+    - kamusta ka
+    - uy hello
+    - uy hi
+    - anyone there
+    - is anyone there
+    - anybody here
+    - hello is this buksu
+    - hi buksu chatbot
+    - good am
+    - good pm
+    - gm
+    - gd morning
+
+- intent: goodbye
+  examples: |
+    - bye
+    - goodbye
+    - see you later
+    - see you
+    - take care
+    - bye bye
+    - have a nice day
+    - until next time
+    - catch you later
+    - gotta go
+    - i have to go
+    - talk to you later
+    - thanks bye
+    - thank you goodbye
+    - salamat paalam
+    - paalam
+    - bye for now
+    - see ya
+    - later
+    - im leaving
+    - i need to go
+    - that's all for now
+    - bye thanks for the help
+    - goodbye for now
+    - thanks and goodbye
+    - take care goodbye
+    - have a good day bye
+    - thanks see you
+    - okay bye
+    - alright bye
+    - ok thats all
+    - thats all thanks
+    - im done thanks
+    - im good now bye
+    - nothing more thanks
+    - no more questions bye
+    - thnks bye
+    - ty goodbye
+    - tyvm bye
+    - tnx bye
+    - salamat na lang
+    - sige paalam
+    - sige bye
+    - ok sige bye
+    - gtg
+    - g2g
+    - brb bye
+    - cya
+    - l8r
+    - peace out
+    - im out
+
+- intent: ask_requirements_freshmen
+  examples: |
+    - what are the requirements for freshmen
+    - freshmen requirements
+    - what do freshmen need to enroll
+    - requirements for incoming freshmen
+    - what documents do freshmen need
+    - freshmen admission requirements
+    - what should freshmen prepare
+    - enrollment requirements for freshmen
+    - what are the freshmen requirements
+    - requirements for first year students
+    - what do i need as a freshman
+    - freshman enrollment documents
+    - documents needed for freshmen
+    - what papers do freshmen need
+    - freshmen application requirements
+    - requirements for grade 12 graduates
+    - shs graduate requirements
+    - senior high graduate requirements
+    - what are the requirements for incoming freshmen
+    - freshmen documents required
+    - what should i prepare as a freshman
+    - admission requirements for freshmen
+    - list of requirements for freshmen
+    - freshman papers needed
+    - first year student requirements
+    - grade 12 enrollment requirements
+    - ano ang requirements para sa freshmen
+    - freshmen requirements buksu
+    - buksu freshmen requirements
+    - requirements para sa bagong estudyante
+    - freshman reqs
+    - frosh requirements
+    - requirements ng freshmen
+    - ano kailangan ng freshman
+    - what do i bring as freshman
+    - freshmen docs needed
+    - incoming freshman requirements
+    - grade 12 student requirements
+    - shs requirements for college
+    - requirements for shs grads
+    - papeles para freshmen
+    - i am a freshman what do i need
+    - im grade 12 what requirements
+    - im a shs graduate requirements
+    - requirements if im a freshmen
+    - what requirements if i just graduated shs
+    - bagong pasok requirements
+    - requirements ng first year
+    - 1st year requirements
+    - fr requirements
+    - freshie requirements
+
+- intent: ask_requirements_transferee
+  examples: |
+    - what are the requirements for transferees
+    - transferee requirements
+    - what do transferees need to enroll
+    - requirements for transfer students
+    - what documents do transferees need
+    - transferee admission requirements
+    - what should transferees prepare
+    - enrollment requirements for transferees
+    - what are the transferee requirements
+    - requirements for transferring students
+    - what do i need as a transferee
+    - transferee enrollment documents
+    - documents needed for transferees
+    - what papers do transferees need
+    - transferee application requirements
+    - requirements for those transferring
+    - shifting requirements
+    - what are the requirements for transfer students
+    - transferee documents required
+    - what should i prepare as a transferee
+    - admission requirements for transferees
+    - list of requirements for transferees
+    - transferee papers needed
+    - transfer student requirements
+    - requirements to transfer to buksu
+    - ano ang requirements para sa transferee
+    - transferee requirements buksu
+    - buksu transferee requirements
+    - requirements para sa lilipat na estudyante
+    - how to transfer to buksu
+    - transferee reqs
+    - transfer reqs
+    - requirements ng transferee
+    - ano kailangan ng transferee
+    - what do i bring as transferee
+    - transferee docs needed
+    - shifting student requirements
+    - i want to transfer to buksu requirements
+    - im transferring what requirements
+    - from other school requirements
+    - lilipat ako requirements
+    - papeles para transferee
+    - i am a transferee what do i need
+    - what requirements if im a transferee
+    - requirements if i transfer from other university
+    - changing school requirements
+    - coming from other school requirements
+    - 2nd year transferee requirements
+    - 3rd year transferee requirements
+    - can i transfer to buksu
+
+- intent: ask_tuition_fee
+  examples: |
+    - how much is the tuition fee
+    - what is the tuition fee
+    - tuition fee
+    - how much do i pay for tuition
+    - cost of tuition
+    - how much is enrollment
+    - enrollment fee
+    - how much is the school fee
+    - what are the fees
+    - miscellaneous fees
+    - how much does it cost to study
+    - tuition and fees
+    - how much is tuition per semester
+    - semester fee
+    - what is the total fee
+    - magkano ang tuition
+    - magkano ang bayad sa enrollment
+    - how much is it to enroll
+    - tuition fee buksu
+    - buksu tuition fee
+    - cost of studying at buksu
+    - how expensive is buksu
+    - is tuition free
+    - free tuition
+    - do i need to pay tuition
+    - how much money do i need for enrollment
+    - total cost of enrollment
+    - semestral fees
+    - payment for enrollment
+    - how much should i prepare for tuition
+    - tuition amount
+    - bayarin sa enrollment
+    - magkano bayad
+    - how much bayad
+    - fees in buksu
+    - school fees
+    - enrollment payment
+    - is buksu free
+    - libre ba sa buksu
+    - free ba ang tuition
+    - may bayad ba
+    - wala bang bayad
+    - tuition fee per sem
+    - how much per semester
+    - enrollment expenses
+    - gastos sa enrollment
+    - budget for enrollment
+    - how much budget
+    - is it expensive to study at buksu
+    - mahal ba sa buksu
+    - affordable ba buksu
+    - misc fees
+
+- intent: ask_program_offered
+  examples: |
+    - what programs are offered
+    - what courses are available
+    - list of programs
+    - what can i study at buksu
+    - available courses
+    - what degrees do you offer
+    - programs offered
+    - courses offered
+    - what are the programs at buksu
+    - what majors are available
+    - list of courses
+    - what can i take at buksu
+    - available programs
+    - buksu courses
+    - buksu programs
+    - what programs does buksu have
+    - college courses offered
+    - undergraduate programs
+    - graduate programs
+    - what degree programs are available
+    - ano ang mga kurso sa buksu
+    - ano ang mga programa
+    - what courses can i enroll in
+    - what are the available majors
+    - what fields of study are offered
+    - buksu degree programs
+    - list of available courses
+    - what are the college programs
+    - academic programs offered
+    - what course should i take
+    - course offerings
+    - do you have IT course
+    - do you have nursing
+    - do you have education course
+    - is there bsit
+    - is there bscs
+    - is there bsed
+    - is there beed
+    - do you offer agriculture
+    - do you offer criminology
+    - ano mga course
+    - may IT ba
+    - may nursing ba
+    - may education ba
+    - meron bang engineering
+    - available courses in buksu
+    - course list
+    - what can i take
+    - what courses available
+    - anong pwede kunin
+    - anong pwede itake
+    - what strand for this course
+
+- intent: ask_admission_start
+  examples: |
+    - when does admission start
+    - when is enrollment
+    - admission schedule
+    - when can i apply
+    - enrollment schedule
+    - when does enrollment open
+    - admission dates
+    - enrollment dates
+    - when is the admission period
+    - when can i enroll
+    - start of admission
+    - when is application period
+    - when does application start
+    - admission opening
+    - enrollment opening
+    - kailan ang enrollment
+    - kailan magsisimula ang admission
+    - when is the next enrollment
+    - admission period buksu
+    - buksu enrollment schedule
+    - when can i apply to buksu
+    - application deadline
+    - enrollment deadline
+    - when should i apply
+    - application schedule
+    - when does the semester start
+    - start of classes
+    - when do classes begin
+    - academic calendar
+    - enrollment period dates
+    - kelan enrollment
+    - kelan admission
+    - kelan mag apply
+    - what month is enrollment
+    - what date is enrollment
+    - enrolment schedule
+    - enrollmnt dates
+    - when registration
+    - registration schedule
+    - when can i register
+    - kelan pwede mag enroll
+    - kelan bukas enrollment
+    - open na ba enrollment
+    - is enrollment open
+    - is admission open now
+    - bukas na ba admission
+    - enrollment period
+    - when is first sem enrollment
+    - when is second sem enrollment
+    - summer enrollment when
+    - midyear enrollment
+
+- intent: ask_admission_process
+  examples: |
+    - how do i apply
+    - what is the admission process
+    - how to enroll
+    - admission process
+    - enrollment process
+    - steps to apply
+    - how to apply at buksu
+    - application process
+    - how can i enroll
+    - what are the steps to enroll
+    - how does admission work
+    - procedure for admission
+    - procedure for enrollment
+    - how to become a student
+    - paano mag apply
+    - paano mag enroll
+    - steps to become a student
+    - how do i get admitted
+    - admission procedure
+    - enrollment procedure
+    - what should i do to apply
+    - where do i apply
+    - where do i enroll
+    - how to register
+    - registration process
+    - how to sign up for enrollment
+    - buksu application process
+    - buksu enrollment process
+    - guide to enrollment
+    - how to apply for admission
+    - steps for enrollment
+    - pano mag apply
+    - pano mag enroll
+    - paano yung process
+    - anong steps sa enrollment
+    - what to do to enroll
+    - how to start application
+    - where to start application
+    - saan mag apply
+    - saan mag enroll
+    - application steps
+    - enrollment guide
+    - enrollment instructions
+    - how to apply online
+    - online application process
+    - pano online application
+    - is there online enrollment
+    - pwede ba online application
+    - walk in application
+    - pwede ba walk in
+
+- intent: ask_school_location
+  examples: |
+    - where is buksu located
+    - what is the address of buksu
+    - school location
+    - where is the school
+    - buksu address
+    - how do i get to buksu
+    - location of buksu
+    - where is bukidnon state university
+    - address of the university
+    - where can i find buksu
+    - nasaan ang buksu
+    - saan ang buksu
+    - buksu location
+    - where is the campus
+    - campus location
+    - main campus address
+    - how to go to buksu
+    - directions to buksu
+    - where is buksu main campus
+    - buksu main campus location
+    - physical address
+    - university address
+    - school address
+    - where is the university located
+    - location of the school
+    - buksu malaybalay
+    - is buksu in malaybalay
+    - buksu bukidnon address
+    - where exactly is buksu
+    - map to buksu
+    - saan located buksu
+    - san ba buksu
+    - address ng buksu
+    - where is the main campus
+    - how to get to buksu
+    - directions going to buksu
+    - papunta sa buksu
+    - paano pumunta sa buksu
+    - how far is buksu
+    - what city is buksu
+    - is buksu in the city
+    - near what landmark
+    - malapit saan buksu
+    - buksu exact location
+    - buksu full address
+    - is there parking
+    - accessible ba buksu
+    - where is registrar office
+    - where is admissions office
+
+- intent: ask_contact
+  examples: |
+    - how can i contact buksu
+    - what is the contact number
+    - buksu contact number
+    - phone number of buksu
+    - email of buksu
+    - buksu email address
+    - how to reach buksu
+    - contact information
+    - contact details
+    - buksu hotline
+    - how do i call buksu
+    - paano makontak ang buksu
+    - contact number
+    - telephone number
+    - buksu phone
+    - office number
+    - registrar contact
+    - admission office contact
+    - how to contact admissions
+    - buksu contact info
+    - ways to contact buksu
+    - buksu email
+    - official email
+    - official contact number
+    - how to inquire at buksu
+    - inquiry contact
+    - where to send inquiries
+    - customer service buksu
+    - help desk contact
+    - buksu support contact
+    - cp number ng buksu
+    - cellphone number buksu
+    - landline ng buksu
+    - number ng registrar
+    - number ng admissions
+    - email address
+    - where to email
+    - paano mag email
+    - social media ng buksu
+    - facebook ng buksu
+    - buksu fb page
+    - messenger ng buksu
+    - how to message buksu
+    - how to chat buksu
+    - office hours
+    - what time open
+    - anong oras bukas
+    - pano mag inquire
+    - where to inquire
+    - who to contact
+    - sino kausap
+
+- intent: affirm
+  examples: |
+    - yes
+    - yeah
+    - yep
+    - yup
+    - sure
+    - of course
+    - ok
+    - okay
+    - oo
+    - opo
+    - yes please
+    - yes i do
+    - yes i am
+    - definitely
+    - absolutely
+    - correct
+    - right
+    - thats right
+    - exactly
+    - for sure
+    - certainly
+    - indeed
+    - affirmative
+    - yea
+    - ya
+    - ye
+    - uu
+    - sige
+    - go ahead
+    - proceed
+    - continue
+
+- intent: deny
+  examples: |
+    - no
+    - nope
+    - nah
+    - no thanks
+    - not really
+    - hindi
+    - hindi po
+    - ayaw
+    - no i dont
+    - no i am not
+    - i dont think so
+    - not interested
+    - never
+    - negative
+    - not at all
+    - absolutely not
+    - no way
+    - wag na
+    - pass
+    - skip
+    - next time
+    - maybe later
+    - not now
+    - im good
+    - all good
+    - thats enough
+    - no more
+    - wala na
+    - ayoko na
+
+- intent: ask_followup
+  examples: |
+    - what else
+    - anything else
+    - is there more
+    - tell me more
+    - more info
+    - more information
+    - can you explain more
+    - elaborate please
+    - what about
+    - how about
+    - and then
+    - whats next
+    - continue
+    - go on
+    - ano pa
+    - may iba pa ba
+    - meron pa ba
+    - what other options
+    - any other
+    - other requirements
+    - other documents
+    - other courses
+    - other programs
+    - what are the alternatives
+    - what else do i need
+    - anything i should know
+    - important info
+    - additional info
+    - extra info
+    - more details please
+
+- intent: thank_you
+  examples: |
+    - thank you
+    - thanks
+    - thanks a lot
+    - thank you so much
+    - ty
+    - tnx
+    - thnks
+    - tysm
+    - salamat
+    - salamat po
+    - maraming salamat
+    - thank you for the help
+    - thanks for the info
+    - thank you for the information
+    - i appreciate it
+    - appreciate the help
+    - very helpful
+    - that was helpful
+    - great thanks
+    - awesome thanks
+    - perfect thanks
+    - okay thank you
+    - alright thanks
+    - got it thanks
+    - understood thanks
+    - noted thanks
+    - thank u
+    - thx
+    - big thanks
+    - much appreciated
+
+- intent: out_of_scope
+  examples: |
+    - what is the weather today
+    - can you tell me a joke
+    - who is the president
+    - what is your name
+    - are you a robot
+    - what is love
+    - tell me something funny
+    - play music
+    - what time is it
+    - who won the game
+    - what is 2 plus 2
+    - can you sing
+    - what is the meaning of life
+    - tell me a story
+    - what is your favorite color
+    - how old are you
+    - are you real
+    - what can you do
+    - help me with my homework
+    - what is the capital of france
+    - who created you
+    - do you have feelings
+    - what is ai
+    - can you dance
+    - what is the news today
+    - random question
+    - something unrelated
+    - i dont know what to ask
+    - just testing
+    - this is a test
+    - hello robot
+    - are you human
+    - whos the president of philippines
+    - whats trending
+    - give me lottery numbers
+    - predict the future
+    - sing a song
+    - make me laugh
+    - asdfghjkl
+    - random stuff
+    - blah blah
+    - test test
+    - idk
+    - nothing
+    - nevermind
+    - nvm
+    - forget it
+    - wrong chat
+    - oops wrong send
+    - di ko alam
+    - wala lang

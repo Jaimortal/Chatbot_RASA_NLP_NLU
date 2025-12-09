@@ -1,0 +1,307 @@
+{
+    "faqs":[
+        {
+            "intent": "about_buksu",
+            "answer": [
+                "Bukidnon State University is a state university located in Malaybalay City, Bukidnon, Philippines. The school was formerly known as Bukidnon State College. It is the only university in the Province of Bukidnon that carries the name of Bukidnon in its official name.",
+                "Bukidnon State University is currently TOP 400 World University Rankings for Innovation (WURI) 2025"
+            ],
+            "follow_up": [
+                "Furthermore Bukidnon State University (BukSU) provides an extensive selection of college programs, empowering students to pursue their passions and build their future with confidence. Here are the programs that they can offer to us",
+                "",
+                "Bachelor of Science in Environmental Science Major in Environmental Heritage Studies",
+                "Bachelor of Science in Automotive Technology",
+                "Bachelor of Arts in Philosophy",
+                "Bachelor of Secondary Education Major in Filipino",
+                "Bachelor of Science in Nursing",
+                "Bachelor of Secondary Education Major in Mathematics",
+                "Bachelor of Arts in English Language",
+                "Bachelor of Elementary Education",
+                "Bachelor of Science in Information Technology",
+                "Bachelor of Arts in Social Science",
+                "Bachelor of Science in Electronics Technology",
+                "Bachelor of Science in Development Communication",
+                "Bachelor of Science in Biology Major in Biotechnology",
+                "Bachelor of Arts in Economics",
+                "Bachelor of Early Childhood Education",
+                "Bachelor of Science in Community Development",
+                "Bachelor of Arts in Sociology",
+                "Bachelor of Science in Hospitality Management",
+                "Bachelor of Science in Mathematics",
+                "Bachelor of Science in Food Technology",
+                "Bachelor of Physical Education",
+                "Bachelor of Public Administration",
+                "Bachelor of Science in Entertainment and Multimedia Computing Major in Digital Animation Technology",
+                "Bachelor of Science in Accountancy",
+                "Bachelor of Secondary Education Major in Science",
+                "Bachelor of Secondary Education Major in English",
+                "Bachelor of Science in Business Administration major in Financial Management",
+                "Bachelor of Secondary Education Major in Social Studies",
+                " ",
+                "And those are the only courses that Buksu Main campus can provide as of 2025, for more information you can check the buksu admission list of courses",
+                "https://admissions.buksu.edu.ph/courses"
+
+            ]
+        },
+        {
+            "intent":"who_are_president",
+            "answer":[
+                "Here are the List of Presidents of Bukidnon State University.",
+                "Current President: Dr. Joy M. Mirasol, The 3rd University President",
+                "Year 2022 - 2023: Atty. Ryan Estevez, The OIC University President",
+                "Year 2015 - 2022: Dr. Oscar B. Cabañelez, The 2nd University President",
+                "Year 2007 - 2015: Dr. Victor M. Barroso, The 1st University President",
+                "This are the President of Bukidnon State University.",
+                "Do you want me to go more deeper and show the list of the President's before the Bukidnon State University become University?"
+            ],
+            "follow_up": [
+                "Okay here are the list of all the President's Of BUKSU - Bukidnon State University,",
+                "Including the War Years.",
+                "Current President: Dr. Joy M. Mirasol, The 3rd University President",
+                "Year 2022 - 2023: Atty. Ryan Estevez, The OIC University President",
+                "Year 2015 - 2022: Dr. Oscar B. Cabañelez, The 2nd University President",
+                "Year 2007 - 2015: Dr. Victor M. Barroso, The 1st University President",
+                "This are the President of Bukidnon State University.",
+                " ",
+                "Year 1998 - 2007: Dr. Victor M. Barroso, The 3rd President",
+                "Year 1986 - 1998: Dr. Teresita T. Tumapon, The 2nd president",
+                "Year 1976 - 1986: Dr. Jaime M. Gellor, The 1st President",
+                "This are the  President of Bukidnon State College before it becomes University",
+                " ",
+                "Year 1969 - 1976: Mr. Pacifico A. Ramos, The Superintendent",
+                "Year 1950 - 1969: Mr. Pacifico A. Ramos, The Superintendent",
+                "Year 1949 - 1950: Mrs. Gliceria B. Soriano, The Superintendent",
+                "Year 1948 - 1949: Mr. Bartolome Monje, The Superintendent",
+                "Year 1945 - 1948: Mr. Primitivo Lara, The Superintendent",
+                "This are the Superintendent of Bukidnon Normal School before it becomes State of college",
+                " ",
+                "Now proceed to War Years",
+                "Year 1924 - 1940: William H. Pickell",
+                "The Superintendent / Founder of Bukidnon Provincial High School",
+                "This are the all List of the President's, Superintendent, and the founder of Bukidnon State University."
+            ]
+        },
+
+        {
+            "intent": "buksu_mission",
+            "answer": [
+                "Bukidnon State University Mission",
+                " ",
+                "To develop competitive professionals who are committed to build a sustainable life for all through quality instruction, research, extension and production."
+            ],
+            "follow_up":[
+                "okay here all the Vision and Mision incuding the Mandates",
+                " ",
+                "Bukidnon State University Mission",
+                "To develop competitive professionals who are committed to build a sustainable life for all through quality instruction, research, extension and production.",
+                " ",
+                "Bukidnon State University Vision",
+                "A premier institution of innovative and ethical leaders for sustainable development.",
+                " ",
+                "The Mandates",
+                "The University shall primarily provide advanced education, higher technological, professional instruction and training in the fields of education, arts and sciences, public, administration, information technology, accountancy, law and other relevant fields of study. It shall also promote research and extension service, and provide progressive leadership in its areas of specialization.",
+                " ",
+                "The Quality Policy",
+                "Quality Policy BukSU is committed to the development, implementation and improvement of the QMS of the University. The importance of understanding, meeting and enhancing stakeholder requirements is also recognized. This is demonstrated through the Statement of Quality Policy. BukSU commits to provide excellent instruction, responsive research, sustainable extension and quality production for the highest satisfaction of its stakeholders through continual improvement and adherence to applicable requirements.",
+                " ",
+                "To achieve this, we shall:",
+                "Demonstrate academic excellence;",
+                "Harmonize quality assurance efforts;",
+                "Support International and Multicultural Student Services;",
+                "Produce research leaders who are able to initiate innovations in consonance with the mandates of the university;",
+                "Promote production and utilization of research-based innovations, inventions and instructional materials showcasing innovativeness and creativity;",
+                "Develop innovative leaders in extension;",
+                "Enhance the quality of Student Leadership Development;",
+                "Promote Sustainable Infrastructure Development and Functional Connectivity",
+                "Provide an environment for excellence and quality; and",
+                "Utilize customers feedback for the continual improvement of the Quality Management System"
+            ]
+        },
+        {
+            "intent": "buksu_vision",
+            "answer": [
+                "Bukidnon State University Vision",
+                " ",
+                "To develop competitive professionals who are committed to build a sustainable life for all through quality instruction, research, extension and production."
+            ],
+            "follow_up":[
+                "okay here all the Vision and Mision, Mandates including the Quality Policy YOU LITTLE BUSTARD",
+                " ",
+                "Bukidnon State University Mission",
+                "To develop competitive professionals who are committed to build a sustainable life for all through quality instruction, research, extension and production.",
+                " ",
+                "Bukidnon State University Vision",
+                "A premier institution of innovative and ethical leaders for sustainable development.",
+                " ",
+                "The Mandates",
+                "The University shall primarily provide advanced education, higher technological, professional instruction and training in the fields of education, arts and sciences, public, administration, information technology, accountancy, law and other relevant fields of study. It shall also promote research and extension service, and provide progressive leadership in its areas of specialization.",
+                " ",
+                "The Quality Policy",
+                "Quality Policy BukSU is committed to the development, implementation and improvement of the QMS of the University. The importance of understanding, meeting and enhancing stakeholder requirements is also recognized. This is demonstrated through the Statement of Quality Policy. BukSU commits to provide excellent instruction, responsive research, sustainable extension and quality production for the highest satisfaction of its stakeholders through continual improvement and adherence to applicable requirements.",
+                " ",
+                "To achieve this, we shall:",
+                "Demonstrate academic excellence;",
+                "Harmonize quality assurance efforts;",
+                "Support International and Multicultural Student Services;",
+                "Produce research leaders who are able to initiate innovations in consonance with the mandates of the university;",
+                "Promote production and utilization of research-based innovations, inventions and instructional materials showcasing innovativeness and creativity;",
+                "Develop innovative leaders in extension;",
+                "Enhance the quality of Student Leadership Development;",
+                "Promote Sustainable Infrastructure Development and Functional Connectivity",
+                "Provide an environment for excellence and quality; and",
+                "Utilize customers feedback for the continual improvement of the Quality Management System"  
+            ]
+        },
+        {
+            "intent": "buksu_courses",
+            "answer": [
+                "Here are the programs offered by Bukidnon State University based on their official list",
+                " ",
+                "Bachelor of Science in Environmental Science Major in Environmental Heritage Studies",
+                "Bachelor of Science in Automotive Technology",
+                "Bachelor of Arts in Philosophy",
+                "Bachelor of Secondary Education Major in Filipino",
+                "Bachelor of Science in Nursing",
+                "Bachelor of Secondary Education Major in Mathematics",
+                "Bachelor of Arts in English Language",
+                "Bachelor of Elementary Education",
+                "Bachelor of Science in Information Technology",
+                "Bachelor of Arts in Social Science",
+                "Bachelor of Science in Electronics Technology",
+                "Bachelor of Science in Development Communication",
+                "Bachelor of Science in Biology Major in Biotechnology",
+                "Bachelor of Arts in Economics",
+                "Bachelor of Early Childhood Education",
+                "Bachelor of Science in Community Development",
+                "Bachelor of Arts in Sociology",
+                "Bachelor of Science in Hospitality Management",
+                "Bachelor of Science in Mathematics",
+                "Bachelor of Science in Food Technology",
+                "Bachelor of Physical Education",
+                "Bachelor of Public Administration",
+                "Bachelor of Science in Entertainment and Multimedia Computing Major in Digital Animation Technology",
+                "Bachelor of Science in Accountancy",
+                "Bachelor of Secondary Education Major in Science",
+                "Bachelor of Secondary Education Major in English",
+                "Bachelor of Science in Business Administration major in Financial Management",
+                "Bachelor of Secondary Education Major in Social Studies",
+                " ",
+                "And those are the only courses that Buksu Main campus can provide as of 2025, for more information you can check the buksu admission list of courses",
+                "https://admissions.buksu.edu.ph/courses"
+            ],
+            "follow_up":[
+                "It appears that I’ve already shared all the available data at the moment."
+            ]
+        },
+        {
+            "intent": "College_IT",
+            "answer": [
+                "The Bachelor of Science in Information Technology program includes the study of the utilization of both hardware and software technologies involving planning, installing, customizing, operating, managing and administering, and maintaining information technology infrastructure that provides computing solutions to address the needs of an organization.",
+                " ",
+                "The program prepares graduates to address various user needs involving the selection, development, application, integration and management of computing technologies within an organization."
+            ],
+            "follow_up": [
+                "OKay here are the other information of Bachelor of Science in Information Technology",
+                "QUALITY AWARDS",
+                "AACCUP Level III",
+                " ",
+                "PROGRAM OBJECTIVES",
+                "1. Provide students and IT graduates with:",
+                "   a. Broad-based ICT education that serves as the basis for personal growth and lifelong learning.",
+                "   b. Quality and technical education necessary to become ethical and productive professionals in the field of Information Technology.",
+                "   c. Competencies and skills to become globally competitive in response to exponential technological advancement.",
+                "2. Prepare students to become well versed in software installation, operation, development, maintenance and administration and familiar with hardware management and networking.",
+                "3. Equip students with:",
+                "   a. Management and problem solving skills relevant to IT professional practice.",
+                "   b. Knowledge and mastery on the concepts of tools and techniques applicable in different computing areas.",
+                "   c. Skills to effectively communicate with end-users, peers and organizational management in general.",
+                "4. Develop the students’ skills through active participation in community involvement and extension activities.",
+                "5. Enhance students’ technical and academic capabilities through research and development. development. (Institution-Based)",
+                " ",
+                "And those are the only data that i can give to you as of now, for more infomration you can visit any of this links",
+                "https://buksu.edu.ph/course/bsit/",
+                "https://www.facebook.com/BukSUCOTOfficial"
+            ]
+        },
+        {
+            "intent": "buksu_FT",
+            "answer": [
+                "Bachelor of Science in Food Technology is a four-year degree program design to develop professionals in food technology. The program focuses on a mix of pure and applied science, engineering, business, and entrepreneurial skills. It aims to produce professionals who have the capacity to apply the science and technology and related fields of study in post-harvest handling, preparation, processing, packaging, storage, distribution, and marketing of food to ensure food and nutrition security, quality, environmental sustainability and the well-being of individuals, families and communities. The program also aims to promote continued excellence in food science education."
+            ],
+            "follow_up": [
+                "OKay here are the other information of Bachelor of Science in Food Technology",
+                "QUALITY AWARDS",
+                "AACCUP Level III",
+                " ",
+                "PROGRAM OBJECTIVES",
+                "1. To be exposed to the different areas of responsibilities of a food technologist",
+                "2. To apply the knowledge in science in the field of food, specifically in the handling, processing and production",
+                "3. To acquire skills in the handling, preparation and processing of foods; product development skills; research skills; production and people management skills; quality assessment and sensorial evaluation skills; and entrepreneurial skills.",
+                "4. To have extensive exposure in the food industry, with its challenges and potentials",
+                "5. To develop the value of industry, initiative, creativity, service to mankind, productivity, and the spirit of inquiry",
+                " ",
+                "And those are the only data that i can give to you as of now, for more infomration you can visit any of this links",
+                "https://buksu.edu.ph/course/bsft/",
+                "https://www.facebook.com/BukSUCOTOfficial"
+            ]
+        },
+        {
+            "intent": "buksu_ET",
+            "answer": [
+                "The Bachelor of Science and Electronics Technology program offers opportunities for students to learn and apply the scientific knowledge and methods in modern technology to support electronics technology activities in the field of industrial technology. Students are provided a focus on classroom instruction and hands-on laboratory and testing experiences. Moreover, the program prepares the students to become professionals, and be qualified for the positions in the field of electronics technology such as electronic systems analysis and design, technical sales and the service, and engineering operations and maintenance."
+            ],
+            "follow_up": [
+                "OKay here are the other information of Bachelor of Science in Electronics Technology",
+                "QUALITY AWARDS",
+                "AACCUP Level III",
+                " ",
+                "PROGRAM COMPETENCIES",
+                "The BS Electronics Technology program aims for the students to acquire the following competencies:",
+                "a. Demonstrate capabilities in innovative leadership for technological advancements.",
+                "b. Engage in lifelong learning and understanding of the need to keep abreast of the developments in the specific field of practice.(Philippine Framework or PQF level 6 descriptor)",
+                "c. Effectively communicate orally and writing using both English and Filipino.",
+                "d. Work effectively and independently in multi-disciplinary and multi-cultural teams.",
+                "e. Recognize professional, social and ethical responsibility",
+                " ",
+                "And those are the only data that i can give to you as of now, for more infomration you can visit any of this links",
+                "https://buksu.edu.ph/course/bset/",
+                "https://www.facebook.com/BukSUCOTOfficial"
+            ]
+        },
+        {
+            "intent": "buksu_EMC",
+            "answer": [
+                "The Bachelor of Science in Entertainment and Multimedia Computing is the study and use of concepts, principles, and techniques of computing in the design and development of multimedia products and solutions. It includes various applications such as in science, entertainment, education, simulations and advertising.",
+                " ",
+                "The program enables the students to be knowledgeable of the whole pipeline of Digital Animation projects. The students will acquire the independence and creative competencies to articulate project design and requirements of new projects, not necessarily based on standard templates.",
+                " ",
+                "The Digital Animation Technology major is the study and application of fundamental and advanced theories and techniques in 2D and 3D animation, use and development for advancement of animation technologies and production of commercially acceptable content and viable solutions for different platforms such as broadcast, web and mobile cast."
+            ],
+            "follow_up": [
+                "PROGRAM OBJECTIVES",
+                "1. To prepare students and EMC graduates to be:",
+                "a. Game development professionals with specialized knowledge, competencies and values in designing, developing, and producing digital games and/or tools and in managing game development projects for various applications.",
+                "b. Digital animation professionals who are equipped with both creative and technical knowledge, skills, and values in conceptualizing, designing and producing animation products and solutions, and in managing such projects over different technology platforms.",
+                " ",
+                "2. To provide students with:",
+                "a. Comprehensive and relevant training for personal growth and lifelong learning.",
+                "b. Quality education necessary to become ethical professionals imbued with multi-cultural sensitivity and innovative leadership.",
+                "c. Cognitive abilities and technical skills to become globally competitive professionals.",
+                " ",
+                "3. To inculcate students’ social, ethical and professional responsibility through active participation in community involvement and extension activities.",
+                "4. To enhance students’ technical and academic capabilities through research and development.",
+                " ",
+                "And those are the only data that i can give to you as of now, for more infomration you can visit any of this links",
+                "https://buksu.edu.ph/course/bsemc-dat/",
+                "https://www.facebook.com/BukSUCOTOfficial"
+            ]
+        },
+        {
+            "intent": "buksu_AT",
+            "answer": [
+                "Apparently theres no data about AT but this course is 4 years course and thats it."
+            ]
+        }
+    ]
+    
+}

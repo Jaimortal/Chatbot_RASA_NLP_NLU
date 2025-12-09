@@ -1,0 +1,165 @@
+{
+  "buksuMedic":[
+    {
+      "intent":"medic_clinic",
+      "answer":[
+        "The University Medical Clinic is a primary health care facility that is available to render primary health care services and selected specialized services to the Bukidnon State University community. The health service unit is staffed with trained registered professional health personnel. The clinic is responsible in documenting all consulted health cases, collaborative care is practiced for cases that need extended evaluation and apt referral is done for further management."
+      ],
+      "follow_up":[
+        "Apparently Theres no more data that i can give"
+      ]
+    },
+    {
+      "intent": "Med_mission",
+      "answer":[
+        "Bukidnon State University Medical Clinic Mission",
+        "MISSION",
+        "We commit ourselves to:",
+        "Provide prompt, proficient and eminent health services to students, faculty and non-teaching personnel. Participate actively in activities which will sustain the wellness and health of the students."
+      ],
+      "follow_up":[
+        "Okay heres also the Vision of Bukidnon State University Medical Clinic",
+        "VISION",
+        "The University Medical Clinic is a part of the primary health care delivery system that provides holistic health services to ensure optimal well-being of the students, faculty and non-teaching personnel.",
+        " ",
+        "The Goal and Objectives",
+        " ",
+        "Maintain and sustain a healthy environment of the University, through conduct of health assessment and provision of basic health services.",
+        "Identify any existing health problems, render treatment to those which is remedial in nature and notify if needed the teacher-in-charge/parents/guardians.",
+        "Render regular health education and other health promoting activities.",
+        "Coordinate and refer clients to other specialties or departments for continuity of care as needed.",
+        "Document all cases and submit reports monthly to the OSS and to Department of Health in cases of outbreak."
+      ]
+    },
+    {
+      "intent": "Med_vision",
+      "answer":[
+        "Bukidnon State University Medical Clinic Vision",
+        "VISION",
+        "The University Medical Clinic is a part of the primary health care delivery system that provides holistic health services to ensure optimal well-being of the students, faculty and non-teaching personnel."
+      
+      ],
+      "follow_up":[
+        "Okay heres also the Mission of Bukidnon State University Medical Clinic",
+        "MISSION",
+        "We commit ourselves to:",
+        "Provide prompt, proficient and eminent health services to students, faculty and non-teaching personnel. Participate actively in activities which will sustain the wellness and health of the students.",
+        " ",
+        "The Goal and Objectives",
+        " ",
+        "Maintain and sustain a healthy environment of the University, through conduct of health assessment and provision of basic health services.",
+        "Identify any existing health problems, render treatment to those which is remedial in nature and notify if needed the teacher-in-charge/parents/guardians.",
+        "Render regular health education and other health promoting activities.",
+        "Coordinate and refer clients to other specialties or departments for continuity of care as needed.",
+        "Document all cases and submit reports monthly to the OSS and to Department of Health in cases of outbreak."
+      ]
+    },
+    {
+      "intent": "buksu_med_loc",
+      "answer":[
+        "The University Medical Clinic is located at the Ground Floor of the Health Services Building near the old College of Nursing Building."
+      ],
+      "follow_up":[
+        "Apparently Theres no more data that i can give"
+      ]
+    },
+    {
+      "intent": "medical_services",
+      "answer":[
+        "CONSULTATION- If you are experiencing any pain, discomfort, and other unusual symptoms, you can visit the clinic for consultation and receive management and needed medication/s that is intended for your condition. If you have COVID-like symptoms such as FEVER, COUGH, SORE THROAT AND/OR DIARRHEA, we strongly recommend that you should proceed to to the Malaybalay City’s Enhanced Screening Area (ESA) located at the Freedom Park, for further management and consultation as per Local Government Unit (LGU) and our Inter-Agency Task Force (IATF) protocols and preventive measures against COVID19."
+      ],
+      "follow_up":[
+        "DISPENSING OF MEDICATIONS- The clinic has medications requested for the use of our all stakeholders, faculty and non-teaching personnel. We can readily dispense Over-The-Counter drugs or medicines that do not require a prescription such as Multivitamins, Antihistamines, Pain relievers and etc. depending on the patient’s needs. Medications such as Antibiotics are only given when there is proper consultation and prescription given by the physician.",
+        " ",
+        "VITAL SIGNS CHECKING- You can also have your Vital Signs checked in the clinic. Vital Signs monitoring includes Blood Pressure (pressure of circulating blood against the walls of blood vessels), Heart Rate (rate of the heartbeat measured by the number of contractions of the heart per minute), Respiration (the act or process of breathing: the inhaling of oxygen and the exhaling of carbon dioxide) and Temperature (physical quantity that expresses hot and cold such as fever).",
+        " ",
+        "BLOOD SUGAR OR BLOOD GLUCOSE MONITORING – Blood glucose monitoring is the use of a glucose meter, a device usedfor testing the concentration of glucose in the blood (glycemia). For those who wants to check their blood sugar level, most specially those who are known to have Diabetes, you can just go to the clinic and avail this type of service.",
+        " ",
+        "BMI or Body Mass Index checking - Body Mass Index(BMI) is a person's weight in kilograms divided by the square of height in meters.  You can have your BMI checked in our clinic; monitoring this can be used to screen weight categories that may lead to possible health problem, if not managed well in the future. BMI is not the diagnostic of the body fatness or health of a person.",
+        " ",
+        "FIRST AID TREATMENT- If you figured in an accident or have obtained any injury or wound, you may proceed to our clinic to receive First Aid Treatment. If the incident or emergency (i.e., difficulty breathing, unconsciousness) happened outside the university’s premises, we strongly recommend you to call the Malaybalay City’s Emergency Response Team for faster response and treatment and referral to needed facility for management.",
+        " ",
+        "And those are the information that i can give for now, until its update sooner.",
+        "For more information you can actually visit their clinic or contact them using gmail",
+        " ",
+        "buksumedical@yahoo.com"
+      ]
+    },
+    {
+      "intent": "medical_consult",
+      "answer":[
+        "You can have your CONSULTATION on WEEKDAYS (Monday- Friday) at 8:00 AM -12:00NN and 1:00 PM- 5:00 PM except on Holidays. We cater to walk-in patients or you may book for an appointment. Just call the clinic (local 155) or visit our Facebook Page: Buksu-Medical."
+      ],
+      "follow_up":[
+        "Apparently Theres no more data that i can give"
+      ]
+    },
+    {
+      "intent": "free_medicines",
+      "answer": [
+        "A prescription can only be given after you have been checked by our university physician. The medicines, including Multivitamins, in our clinic are given for FREE to all students, faculty and non-teaching employees. However, as much as we want to cater all, we have to prioritize our students who are in need of these medications. In addition, the dispensing of medications depends on the availability of these medicines and the patient’s condition after proper and thorough assessment by our clinic’s physician and nurses."
+      ],
+      "follow_up":[
+        "Apparently Theres no more data that i can give"
+      ]
+    },
+    {
+      "intent": "medical_slip",
+      "answer":[
+        "Yes, we can provide a Medical Certificate and Excuse Slip provided that you have been consulted and advised to rest by the physician. Admission or Out Patient Consultation done outside should be supported with Discharge Form and duly signed Medical Certificate by the Attending Physician"
+      ],
+      "follow_up":[
+        "Apparently Theres no more data that i can give"
+      ]
+    },
+    {
+      "intent": "medical_requirements",
+      "answer":[
+        "Just present your Student ID or study load and fill-out in the University Medical Logbook and Patient Record (if it’s your first turn for consultation of the clinic)."
+      ],
+      "follow_up":[
+        "Apparently Theres no more data that i can give"
+      ]
+    },
+    {
+      "intent": "medical_visit",
+      "answer":[
+        "Yes, you can visit our clinic following proper guidelines in the prevention of spread of COVID19 (PHYSICAL DISTANCING, HANDWASHING AND WEARING OF FACE MASK AND FACE SHIELD AT ALL TIMES) and as long as you are physically present within the school premises. If you have COVID-like symptoms such as FEVER, COUGH, SORE THROAT AND DIARRHEA, we strongly recommend that you should proceed to the Malaybalay City’s Enhanced Screening Area (ESA) for further evaluation and treatment. CONSULTATION are scheduled WEEKDAYS (Monday – Friday) at 8:00 AM – 12:00NN and 1:00 PM – 5:00 PM except on Holidays. We cater all walk-in patients or you may book for an appointment. Just call the Medical Clinic (Local 155) or visit our Facebook Page: Buksu-Medical."
+      ],
+      "follow_up":[
+        "Apparently Theres no more data that i can give"
+      ]
+    },
+    {
+      "intent": "medicine_clinic",
+      "answer":[
+        "Yes, we can readily dispense over-the-counter drugs (medicines that do not require a   prescription) such as multivitamins, antihistamines, pain relievers among other. depending on the patient’s needs. Medications such as antibiotics are only given when there is proper consultation and prescription given by the physician. However, as much as we want to cater to all, we have to prioritize the students who are in need of these medications. And again, the dispensing of medications depends on the availability of these medicines and the patient’s condition after proper and thorough assessment from our clinic’s physician and nurses."
+      ],
+      "follow_up":[
+        "Apparently Theres no more data that i can give"
+      ]
+    },
+    {
+      "intent": "sick_leave",
+      "answer":[
+        "Yes, we can provide a Medical Certificate and counter-sign the Sick Leave form, provided that you have been duly consulted and advised to rest by the University Physician or your Attending Physician. Admission or out-patient consultations should be done outside supported with Discharge Form and duly signed Medical Certificate by the Attending Physician. Sick Leave forms are to be checked by BukSU-HRDU for absences covering at least 3 days."
+      ],
+      "follow_up":[
+        "Apparently Theres no more data that i can give"
+      ]
+    },
+    {
+      "intent": "medical_contact",
+      "answer": [
+        "Apparently the bukidnon state university medical clinic doesn't have contact number, but they have some yahoo and facebook page",
+        " ",
+        "YAHOO: buksumedical@yahoo.com",
+        "Facebook page: https://www.facebook.com/buksumedical/"
+
+      ],
+      "follow_up":[
+        "Apparently Theres no more data that i can give"
+      ]
+    }
+  ]
+}

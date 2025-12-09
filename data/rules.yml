@@ -1,0 +1,77 @@
+version: "3.1"
+
+rules:
+- rule: Respond to greeting
+  steps:
+  - intent: greet
+  - action: action_reply_from_json
+
+- rule: Respond to goodbye
+  steps:
+  - intent: goodbye
+  - action: action_reply_from_json
+
+- rule: Respond to freshmen requirements
+  steps:
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+
+- rule: Respond to transferee requirements
+  steps:
+  - intent: ask_requirements_transferee
+  - action: action_reply_from_json
+
+- rule: Respond to tuition fee inquiry
+  steps:
+  - intent: ask_tuition_fee
+  - action: action_reply_from_json
+
+- rule: Respond to programs offered
+  steps:
+  - intent: ask_program_offered
+  - action: action_reply_from_json
+
+- rule: Respond to admission start
+  steps:
+  - intent: ask_admission_start
+  - action: action_reply_from_json
+
+- rule: Respond to admission process
+  steps:
+  - intent: ask_admission_process
+  - action: action_reply_from_json
+
+- rule: Respond to school location
+  steps:
+  - intent: ask_school_location
+  - action: action_reply_from_json
+
+- rule: Respond to contact inquiry
+  steps:
+  - intent: ask_contact
+  - action: action_reply_from_json
+
+- rule: Respond to affirmation
+  steps:
+  - intent: affirm
+  - action: action_reply_from_json
+
+- rule: Respond to denial
+  steps:
+  - intent: deny
+  - action: action_reply_from_json
+
+- rule: Handle followup questions
+  steps:
+  - intent: ask_followup
+  - action: action_reply_from_json
+
+- rule: Respond to thank you
+  steps:
+  - intent: thank_you
+  - action: action_reply_from_json
+
+- rule: Respond to out of scope
+  steps:
+  - intent: out_of_scope
+  - action: action_reply_from_json

@@ -1,0 +1,59 @@
+{
+    "ICTdata":[
+        {
+            "intent": "about_ict",
+            "answer": [
+            "The Information & Communications Technology Services Unit (ICT-SU) of Bukidnon State University",
+            "It handles the technical aspect of the university processes involving the areas of information systems, network, technical services, and web development. It is also involved in the expansion of IT infrastructure and hardware, maintenance and upgrade of Computer Laboratories and Audio-Visual Center, management of internet bandwidth, IT training, and technical support."
+        ]
+        },
+        {
+            "intent":"get_wifi_access",
+            "answer":[
+                "Apparently theres no data of process on how could you get some wifi access, but i can give you some tutorial on where could you get it. do you want me to include it?"
+            ],
+            "follow_up": [
+                "Heres how you could get any wifi connection that ICT could offer to you.",
+                "Go to Finance Building 3rd floor.",
+                "In front of Audio laboratory you could See ICT office",
+                "You can see all of those numbers computer laboratory? if you see Comlab 6 Computer Laboratory 6, then you sould see the ICT office which is located on the right side of comlab 6 - Computer Laboratory 6"
+            ]
+        },
+
+        {
+            "intent": "ict_mission",
+            "answer":[
+                "To provide reliable and secure ICT infrastructure and services framework enable for the academic community to exploit innovative information technologies that will support instruction, research, extension and production"
+            ],
+            "follow_up":[
+                "Okay here's the vision of ICT - Inforamtion & Communication Technology",
+                "Innovative and motivated technology professionals providing secure ICT infrastructure and excellent service"
+            ]
+        },
+                {
+            "intent": "ict_vision",
+            "answer":[
+                "Innovative and motivated technology professionals providing secure ICT infrastructure and excellent service"
+            ],
+            "follow_up":[
+                "Okay here's the Mission of ICT - Inforamtion & Communication Technology",
+                "To provide reliable and secure ICT infrastructure and services framework enable for the academic community to exploit innovative information technologies that will support instruction, research, extension and production"
+            ]
+        },
+        {
+            "intent": "location_best_wifi",
+            "answer":[
+                "There are some places in buksu that has the best wifi Spot",
+                "for those who are using Smart Wifi here are the best Spots",
+                "COT building - COT lobby 1st Floor",
+                "CAS Building - CAS Old Building Lobby",
+                "Old COT Building - Student Lounge",
+                "University Library - from 1st to 3rd floor",
+                "University Library - Gymnasium Entrance",
+                " ",
+                "For more Information and location of the best wifi Spot in BUKSU.",
+                "visit https://ictsu.buksu.edu.ph/buksu-smart-wifi/"
+            ]
+        }
+    ]
+}

@@ -1,0 +1,23 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - ask_requirements_freshmen
+  - ask_requirements_transferee
+  - ask_tuition_fee
+  - ask_program_offered
+  - ask_admission_start
+  - ask_admission_process
+  - ask_school_location
+  - ask_contact
+  - affirm
+  - deny
+  - ask_followup
+  - thank_you
+  - out_of_scope
+
+actions:
+  - action_reply_from_json
+  - action_set_student_type_freshmen
+  - action_set_student_type_transferee

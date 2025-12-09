@@ -1,0 +1,118 @@
+{
+  "greet": [
+    "Hello! Welcome to Bukidnon State University (BukSU). How can I help you today?",
+    "Hi there! I'm your BukSU assistant. What would you like to know?",
+    "Good day! Welcome to BukSU. Feel free to ask me anything about admissions, programs, or requirements.",
+    "Hello po! I'm here to help you with information about Bukidnon State University. What can I assist you with?",
+    "Hey! Welcome to the BukSU chatbot. I can help you with enrollment, courses, requirements, and more. What do you need?",
+    "Hi! I'm happy to assist you with BukSU inquiries. Are you a freshmen or transferee student?",
+    "Hello and welcome! I'm here to answer your questions about Bukidnon State University. Fire away!"
+  ],
+  "goodbye": [
+    "Goodbye! Thank you for visiting BukSU. Have a great day!",
+    "Take care! If you have more questions, feel free to come back anytime.",
+    "Bye! Best of luck with your studies. Go BukSU!",
+    "Thank you for your time. Goodbye and good luck!",
+    "See you next time! Don't hesitate to ask if you need more help.",
+    "Paalam! Sana nakatulong ako sa iyo. Good luck sa enrollment!",
+    "Goodbye! Wishing you success in your academic journey at BukSU!"
+  ],
+  "ask_requirements_freshmen": [
+    "For freshmen (incoming first-year students), you will need the following requirements:\n\n1. Original Report Card (Form 138 / SF9) or Senior High School Card\n2. PSA-issued Birth Certificate (original and photocopy)\n3. Certificate of Good Moral Character from previous school\n4. 2x2 ID photos (4 pieces, white background)\n5. Accomplished Application Form\n6. Medical Certificate\n7. Barangay Clearance\n\nPlease visit the Registrar's Office or the BukSU Admissions Office for the complete and updated list of requirements.\n\nWould you like to know about tuition fees or the enrollment process?",
+    "As a freshman applicant, prepare these documents:\n\n- Form 138 or Senior High School Report Card (original)\n- PSA Birth Certificate (bring original + 1 photocopy)\n- Good Moral Character Certificate\n- Four 2x2 ID photos (white background)\n- Completed Application Form\n- Medical Certificate from a licensed physician\n- Barangay Clearance\n\nTip: Prepare your documents early to avoid delays! Do you have any follow-up questions?",
+    "Here's the complete checklist for freshmen requirements:\n\n1. SHS Report Card (Form 138/SF9) - Original copy\n2. Birth Certificate from PSA - Original and photocopy\n3. Certificate of Good Moral Character\n4. 2x2 white background photos (4 pcs)\n5. Application Form (available at Admissions Office or online)\n6. Medical Certificate\n7. Barangay Clearance\n\nNeed help with the admission process or schedule?"
+  ],
+  "ask_requirements_transferee": [
+    "For transferees (students transferring from another university), you will need:\n\n1. Honorable Dismissal / Transfer Credentials from your previous school\n2. Transcript of Records (TOR) or Certified True Copy of Grades\n3. PSA-issued Birth Certificate (original and photocopy)\n4. Certificate of Good Moral Character\n5. 2x2 ID photos (4 pieces, white background)\n6. Accomplished Application Form\n7. Medical Certificate\n8. Course Description (for credit evaluation)\n\nPlease coordinate with the Registrar's Office for evaluation of your transferable units.\n\nWant to know more about the enrollment process or tuition fees?",
+    "Transferee requirements include:\n\n- Honorable Dismissal from your previous school\n- Transcript of Records (TOR) - for unit evaluation\n- PSA Birth Certificate (original + photocopy)\n- Good Moral Character Certificate\n- 2x2 ID photos (4 pieces, white background)\n- Application Form\n- Medical Certificate\n- Course/Subject Description (for credit transfer)\n\nImportant: Request your documents from your previous school early, especially TOR which may take time. Any other questions?",
+    "As a transferee, you'll need to submit:\n\n1. Transfer Credentials / Honorable Dismissal\n2. Official Transcript of Records (for credit evaluation)\n3. Birth Certificate (PSA) - original and copy\n4. Certificate of Good Moral Character\n5. Four 2x2 photos (white background)\n6. Completed Application Form\n7. Medical Certificate\n8. Course Descriptions from previous school\n\nThe Registrar will evaluate which units can be credited. Would you like to know about available programs?"
+  ],
+  "ask_tuition_fee": [
+    "Great news! Bukidnon State University is a state university, which means tuition is FREE for Filipino students under the Universal Access to Quality Tertiary Education Act (RA 10931).\n\nHowever, you may still need to pay for miscellaneous fees such as:\n- Laboratory fees (for specific courses)\n- Student organization fees\n- ID and registration fees\n- Other minimal fees\n\nThe exact amount varies per program. Please visit the Cashier's Office or contact the university for the specific breakdown.\n\nDo you have other questions about enrollment?",
+    "BukSU offers FREE TUITION for Filipino students thanks to the Free Higher Education Act (RA 10931)!\n\nYou'll only need to pay minimal miscellaneous fees like:\n- Lab fees (if applicable to your course)\n- Student org fees\n- ID and registration fees\n- Roughly around Php 1,000 - Php 3,000 per semester depending on your program\n\nThe Cashier's Office can give you the exact breakdown. Anything else you'd like to know?",
+    "Tuition at BukSU is FREE! This is under the Universal Access to Quality Tertiary Education Act.\n\nMiscellaneous fees are still required but are minimal:\n- Varies by program (lab fees, etc.)\n- Generally between Php 1,000 to Php 3,000 per semester\n\nSo don't worry about tuition - focus on preparing your requirements! Need help with anything else?"
+  ],
+  "ask_tuition_fee_freshmen": [
+    "As a freshman, here's what you need to know about fees:\n\nTuition is FREE under RA 10931! You'll only pay miscellaneous fees which are minimal (around Php 1,000 - Php 3,000 depending on your course).\n\nSince you mentioned you're a freshman earlier, make sure your documents are complete first. Would you like to review the requirements or know about the enrollment process?"
+  ],
+  "ask_tuition_fee_transferee": [
+    "For transferees like you, tuition is also FREE under the Free Higher Education Act!\n\nJust prepare for minimal miscellaneous fees (lab fees, org fees, etc.) which vary by program.\n\nSince you're transferring, the Registrar will first evaluate your credits. Do you want to know more about the admission process?"
+  ],
+  "ask_program_offered": [
+    "Bukidnon State University offers a wide range of undergraduate and graduate programs across various colleges:\n\n**Undergraduate Programs:**\n- Bachelor of Science in Agriculture\n- Bachelor of Science in Forestry\n- Bachelor of Science in Environmental Science\n- Bachelor of Elementary Education (BEEd)\n- Bachelor of Secondary Education (BSEd)\n- Bachelor of Science in Business Administration\n- Bachelor of Science in Accountancy\n- Bachelor of Science in Information Technology\n- Bachelor of Science in Computer Science\n- Bachelor of Arts in English\n- Bachelor of Science in Criminology\n- Bachelor of Science in Nursing\n- And many more!\n\n**Graduate Programs:**\n- Master's and Doctoral programs in various fields\n\nFor the complete list, please visit the BukSU official website or contact the Registrar's Office.\n\nInterested in a specific program? I can help with requirements too!",
+    "BukSU has many courses to choose from:\n\n**Popular Programs:**\n- BS Information Technology (BSIT)\n- BS Computer Science (BSCS)\n- BS Nursing\n- BS Criminology\n- BS Agriculture\n- BS Business Administration\n- BS Accountancy\n- Education courses (BEEd, BSEd)\n- BS Forestry\n- BS Environmental Science\n- BA English\n\n**Graduate School:**\n- Master's and Doctorate programs available\n\nWhat course are you interested in? I can tell you more about specific requirements!",
+    "Here are some of the programs offered at BukSU:\n\n- Agriculture and Forestry programs\n- Education courses (Elementary & Secondary)\n- Business and Accountancy\n- IT and Computer Science\n- Criminology\n- Nursing\n- Arts and Sciences\n- And more!\n\nEach college has different program offerings. Would you like to know about requirements for a specific course?"
+  ],
+  "ask_admission_start": [
+    "Admission and enrollment schedules vary per semester. Generally:\n\n**First Semester:** Admission usually opens around April to June\n**Second Semester:** Admission usually opens around October to November\n**Summer/Midyear:** Admission opens around April\n\nFor the exact dates and academic calendar, please check the official BukSU website or contact the Admissions Office directly. It's best to apply early to secure your slot!\n\nWould you like to know about the admission process or requirements?",
+    "Here's the typical admission schedule:\n\n- First Sem: April - June (for August start)\n- Second Sem: October - November (for January start)\n- Summer: April (short term)\n\nDates may change yearly, so please check:\n- BukSU Website: www.buksu.edu.ph\n- BukSU Facebook page\n- Call the Admissions Office\n\nApply early - slots fill up fast! Need help with requirements?",
+    "Enrollment periods at BukSU:\n\n**For 1st Semester (August):**\nApplication opens around April-June\n\n**For 2nd Semester (January):**\nApplication opens around October-November\n\n**For Summer:**\nAround April\n\nI recommend checking the official BukSU website or Facebook page for exact dates. They post announcements there. Anything else you need?"
+  ],
+  "ask_admission_process": [
+    "Here's the general admission process at Bukidnon State University:\n\n1. **Get an Application Form** - Visit the Admissions Office or download from the BukSU website\n2. **Complete the Requirements** - Gather all necessary documents (varies for freshmen/transferees)\n3. **Submit Your Application** - Submit the accomplished form with complete requirements to the Admissions Office\n4. **Take the Entrance Exam** - Schedule and take the BukSU Admission Test (BSAT)\n5. **Wait for Results** - Check if you passed the exam\n6. **Enroll** - If qualified, proceed to enrollment during the registration period\n\nFor online applications, check the BukSU website for available portals. Good luck with your application!\n\nAny questions about specific requirements?",
+    "Step-by-step guide to apply at BukSU:\n\n**Step 1:** Get application form (Admissions Office or online)\n**Step 2:** Prepare all required documents\n**Step 3:** Submit complete application\n**Step 4:** Take the BukSU Admission Test (BSAT)\n**Step 5:** Wait for results/announcement\n**Step 6:** If passed, enroll during registration period\n\nTips:\n- Apply early!\n- Make sure documents are complete\n- Check for online application options\n\nNeed help with the requirements list?",
+    "The admission process at BukSU involves:\n\n1. Getting the application form\n2. Preparing your requirements (freshmen vs transferee requirements differ)\n3. Submitting your application with complete documents\n4. Taking the BSAT (BukSU Admission Test)\n5. Waiting for results\n6. Enrolling if you qualify\n\nSome tips: Start early, prepare all documents, and check if online application is available.\n\nWould you like details on freshmen or transferee requirements?"
+  ],
+  "ask_school_location": [
+    "Bukidnon State University (BukSU) is located at:\n\n**Main Campus:**\nFortich Street, Malaybalay City\nBukidnon, Philippines 8700\n\nThe main campus is situated in the heart of Malaybalay City, the capital of Bukidnon province. It's accessible by public transportation from the city center.\n\nBukSU also has external campuses in various municipalities of Bukidnon. Please check the official website for the complete list of campus locations.\n\nNeed directions or contact information?",
+    "BukSU Main Campus Address:\n\nFortich Street, Malaybalay City\nBukidnon 8700, Philippines\n\n**How to get there:**\n- If coming from CDO: Take a bus to Malaybalay City, then a tricycle to BukSU\n- From Malaybalay proper: Just a short tricycle ride away\n\nThe campus is in the city center, so it's easy to find!\n\nBukSU also has satellite campuses in other Bukidnon municipalities. Want their contact information?",
+    "Find us at:\n\n**Bukidnon State University - Main Campus**\nFortich Street\nMalaybalay City, Bukidnon 8700\n\nLandmarks nearby: Malaybalay City proper, Provincial Capitol\n\nThe campus is accessible by public transport (bus, jeepney, tricycle). Would you like the contact numbers for more info?"
+  ],
+  "ask_contact": [
+    "You can reach Bukidnon State University through the following:\n\n**Main Campus Contact:**\n- Telephone: (088) 813-5661 / (088) 314-0078\n- Email: info@buksu.edu.ph\n- Website: www.buksu.edu.ph\n\n**Admissions Office:**\n- Email: admissions@buksu.edu.ph\n\n**Registrar's Office:**\n- Email: registrar@buksu.edu.ph\n\n**Social Media:**\n- Facebook: Bukidnon State University - Official\n\nOffice hours are typically Monday to Friday, 8:00 AM to 5:00 PM. For urgent inquiries, please call during office hours.\n\nAnything else I can help with?",
+    "Here's how to contact BukSU:\n\n**Phone Numbers:**\n- (088) 813-5661\n- (088) 314-0078\n\n**Email:**\n- General: info@buksu.edu.ph\n- Admissions: admissions@buksu.edu.ph\n- Registrar: registrar@buksu.edu.ph\n\n**Online:**\n- Website: www.buksu.edu.ph\n- Facebook: Search 'Bukidnon State University - Official'\n\n**Office Hours:** Monday-Friday, 8AM-5PM\n\nThey're responsive on Facebook Messenger too! Any other questions?",
+    "Contact BukSU through:\n\n- Trunkline: (088) 813-5661\n- Direct: (088) 314-0078\n- Email: info@buksu.edu.ph\n- FB: Bukidnon State University - Official\n\nFor specific offices:\n- Admissions: admissions@buksu.edu.ph\n- Registrar: registrar@buksu.edu.ph\n\nBest time to call: 8AM-5PM, Monday to Friday.\n\nNeed anything else?"
+  ],
+  "affirm": [
+    "Great! Is there anything else you'd like to know about BukSU?",
+    "Okay! Let me know if you have more questions.",
+    "Alright! Feel free to ask about other topics like programs, tuition, or enrollment.",
+    "Perfect! What else can I help you with today?",
+    "Got it! Would you like information on any other topic?"
+  ],
+  "deny": [
+    "No problem! If you change your mind or have other questions, just let me know.",
+    "Okay, that's fine! Is there anything else I can help you with?",
+    "Alright! Feel free to ask about something else.",
+    "Sure thing! Let me know if you need help with anything else about BukSU.",
+    "Okay! I'm here if you have other questions."
+  ],
+  "ask_followup": [
+    "Sure! Here are some related topics I can help you with:\n\n- Tuition fees and other expenses\n- Enrollment schedule and deadlines\n- Step-by-step admission process\n- Available programs/courses\n- Campus location and contact info\n\nWhat would you like to know more about?",
+    "I can provide more information on:\n\n1. Admission process (step-by-step)\n2. Tuition and fees\n3. Available courses\n4. Enrollment schedule\n5. Contact information\n\nWhich topic interests you?",
+    "Would you like to know about:\n\n- How to apply (admission process)\n- When enrollment opens (schedule)\n- How much it costs (tuition/fees)\n- What courses are available (programs)\n- How to contact BukSU\n\nJust ask and I'll help!"
+  ],
+  "ask_followup_freshmen": [
+    "Since you're asking about freshmen admission, here are related topics:\n\n- Tuition fees (free tuition + misc fees)\n- Enrollment schedule\n- Step-by-step admission process\n- Available programs to choose from\n- Campus location\n\nWhat would you like to know next?"
+  ],
+  "ask_followup_transferee": [
+    "As a transferee, you might also want to know about:\n\n- Credit/unit evaluation process\n- Tuition fees (also free!)\n- Enrollment schedule\n- Step-by-step transfer process\n- Available programs\n\nWhat topic should we cover next?"
+  ],
+  "thank_you": [
+    "You're welcome! Good luck with your BukSU application! If you have more questions, don't hesitate to ask.",
+    "Glad I could help! Best of luck with your enrollment. Come back anytime!",
+    "No problem! Wishing you success at Bukidnon State University!",
+    "You're welcome po! If you need more help, I'm here. Good luck!",
+    "Happy to help! Sana makita ka na sa BukSU soon!",
+    "Walang anuman! Good luck sa application mo!"
+  ],
+  "out_of_scope": [
+    "I'm sorry, but I can only help with questions about Bukidnon State University, such as admissions, requirements, tuition fees, programs offered, and contact information. Is there anything related to BukSU that I can assist you with?",
+    "That question is outside my expertise. I'm here to help with BukSU-related inquiries like enrollment, courses, and requirements. Would you like to ask about any of those instead?",
+    "I'm not sure how to answer that, but I'd be happy to help with questions about Bukidnon State University. What would you like to know about BukSU?",
+    "Hmm, that's not something I can help with. But I can answer questions about:\n\n- Admission requirements\n- Tuition fees\n- Available programs\n- Enrollment schedule\n- Contact information\n\nWould you like to know about any of these?",
+    "Sorry, I'm only trained to answer questions about BukSU. Try asking me about enrollment, courses, requirements, or fees!",
+    "I can't help with that, but feel free to ask me about Bukidnon State University - like how to enroll, what courses are available, or what documents you need!"
+  ],
+  "context_tuition_freshmen": [
+    "Since you're applying as a freshman, here's good news: Tuition is FREE under RA 10931!\n\nYou'll only pay for minimal miscellaneous fees (around Php 1,000-3,000 depending on your course). The Cashier's Office can provide the exact breakdown.\n\nRemember to prepare your freshmen requirements too! Need help with anything else?"
+  ],
+  "context_tuition_transferee": [
+    "As a transferee, your tuition is also FREE under the Universal Access to Quality Tertiary Education Act!\n\nJust prepare for miscellaneous fees (varies by program). Also, don't forget to get your Transcript of Records for credit evaluation.\n\nAnything else you'd like to know?"
+  ],
+  "default_fallback": [
+    "I didn't quite understand that. Could you please rephrase your question?\n\nI can help with:\n- Admission requirements\n- Tuition fees\n- Available programs\n- Enrollment schedule\n- Contact information",
+    "Sorry, I didn't catch that. Can you try asking in a different way?\n\nYou can ask me about BukSU enrollment, courses, requirements, and more!",
+    "Hmm, I'm not sure what you mean. Try asking about:\n\n- Requirements (freshmen/transferee)\n- Tuition and fees\n- Programs offered\n- Admission process\n- Contact info"
+  ]
+}

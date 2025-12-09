@@ -1,0 +1,54 @@
+I want you to extend the Rasa 3.x chatbot project we generated earlier (Python only, dynamic responses in responses.json) to handle **continuous and multi-turn conversations**. Follow these instructions strictly:
+
+1. **Programming language:** Python only. Do not use JavaScript, React, Node, or any other language.
+
+2. **Multi-turn conversations:**
+   - Use **stories.yml** and **rules.yml** to define conversation flows for multiple steps.
+   - Include follow-ups, context handling, and conditions based on previous intents or slots.
+   - Ensure the bot can continue the conversation naturally after answering a question.
+
+3. **Training data expansion:**
+   - For each intent in nlu.yml, provide **at least 30–50 examples**, including realistic variations of user messages.
+   - Include **slang, abbreviations, local terms, and common typos** for a more robust model.
+   - Add multiple examples for out-of-scope questions to improve confidence handling.
+
+4. **Responses.json:**
+   - Include multiple variations per intent where possible.
+   - Ensure responses are **friendly, conversational, and human-readable**.
+   - Add responses for multi-step dialogues (follow-ups, clarifications).
+
+5. **Domain.yml updates:**
+   - Include **slots if needed** to store user context for multi-turn conversations (e.g., student_type, program_interest).
+   - Keep intents and actions; no static responses.
+
+6. **Actions.py updates:**
+   - Keep `ActionReplyFromJson` to dynamically fetch responses from JSON.
+   - Include logic to **handle slot-based follow-up questions**, e.g., if the user previously asked about freshmen requirements, and now asks tuition, the bot can reference context.
+
+7. **Stories.yml:**
+   - Include multi-turn conversation paths for each main intent (e.g., greet → ask_requirements → follow-up about documents).
+   - Cover at least **5–10 realistic conversation flows per intent**.
+
+8. **Rules.yml:**
+   - Include follow-up rules and default fallback for unknown intents.
+   - Use slot conditions to maintain conversation context.
+
+9. **Config.yml:**
+   - Keep DIETClassifier, RegexFeaturizer, LexicalSyntacticFeaturizer, CountVectorsFeaturizer.
+   - Ensure epochs >= 300 and learning_rate >= 0.002.
+
+10. **Additional requirements:**
+    - Avoid overlapping intents and confusing examples.
+    - YAML and JSON must be correctly formatted.
+    - Generate **ready-to-run files**, fully integrated with Python actions and JSON dynamic responses.
+    - Include as much conversational data as possible to improve accuracy (>80% expected).
+
+11. **Output format:**
+    - Provide the complete updated files:
+      - nlu.yml (with expanded examples)
+      - domain.yml (with slots for multi-turn)
+      - stories.yml (multi-turn flows)
+      - rules.yml (multi-turn and follow-ups)
+      - responses.json (expanded, multiple variations)
+      - actions/actions.py (with slot handling)
+      - config.yml

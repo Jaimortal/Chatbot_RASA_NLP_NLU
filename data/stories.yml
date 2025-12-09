@@ -1,0 +1,181 @@
+version: "3.1"
+
+stories:
+- story: greet and ask freshmen requirements
+  steps:
+  - intent: greet
+  - action: action_reply_from_json
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+
+- story: greet and ask transferee requirements
+  steps:
+  - intent: greet
+  - action: action_reply_from_json
+  - intent: ask_requirements_transferee
+  - action: action_reply_from_json
+
+- story: freshmen requirements then tuition
+  steps:
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+  - intent: ask_tuition_fee
+  - action: action_reply_from_json
+
+- story: transferee requirements then tuition
+  steps:
+  - intent: ask_requirements_transferee
+  - action: action_reply_from_json
+  - intent: ask_tuition_fee
+  - action: action_reply_from_json
+
+- story: requirements then process then goodbye
+  steps:
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+  - intent: ask_admission_process
+  - action: action_reply_from_json
+  - intent: goodbye
+  - action: action_reply_from_json
+
+- story: full admission inquiry flow
+  steps:
+  - intent: greet
+  - action: action_reply_from_json
+  - intent: ask_program_offered
+  - action: action_reply_from_json
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+  - intent: ask_tuition_fee
+  - action: action_reply_from_json
+  - intent: ask_admission_process
+  - action: action_reply_from_json
+  - intent: thank_you
+  - action: action_reply_from_json
+
+- story: ask programs then requirements
+  steps:
+  - intent: ask_program_offered
+  - action: action_reply_from_json
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+
+- story: ask schedule then process
+  steps:
+  - intent: ask_admission_start
+  - action: action_reply_from_json
+  - intent: ask_admission_process
+  - action: action_reply_from_json
+
+- story: ask location then contact
+  steps:
+  - intent: ask_school_location
+  - action: action_reply_from_json
+  - intent: ask_contact
+  - action: action_reply_from_json
+
+- story: complete inquiry with followup
+  steps:
+  - intent: greet
+  - action: action_reply_from_json
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+  - intent: ask_followup
+  - action: action_reply_from_json
+  - intent: thank_you
+  - action: action_reply_from_json
+  - intent: goodbye
+  - action: action_reply_from_json
+
+- story: transferee full flow
+  steps:
+  - intent: greet
+  - action: action_reply_from_json
+  - intent: ask_requirements_transferee
+  - action: action_reply_from_json
+  - intent: ask_admission_process
+  - action: action_reply_from_json
+  - intent: ask_admission_start
+  - action: action_reply_from_json
+  - intent: goodbye
+  - action: action_reply_from_json
+
+- story: tuition inquiry then programs
+  steps:
+  - intent: ask_tuition_fee
+  - action: action_reply_from_json
+  - intent: ask_program_offered
+  - action: action_reply_from_json
+
+- story: affirm after question
+  steps:
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+  - intent: affirm
+  - action: action_reply_from_json
+
+- story: deny and ask different topic
+  steps:
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+  - intent: deny
+  - action: action_reply_from_json
+  - intent: ask_tuition_fee
+  - action: action_reply_from_json
+
+- story: out of scope handling
+  steps:
+  - intent: out_of_scope
+  - action: action_reply_from_json
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+
+- story: contact then location
+  steps:
+  - intent: ask_contact
+  - action: action_reply_from_json
+  - intent: ask_school_location
+  - action: action_reply_from_json
+
+- story: programs then tuition then process
+  steps:
+  - intent: ask_program_offered
+  - action: action_reply_from_json
+  - intent: ask_tuition_fee
+  - action: action_reply_from_json
+  - intent: ask_admission_process
+  - action: action_reply_from_json
+
+- story: thank and goodbye
+  steps:
+  - intent: thank_you
+  - action: action_reply_from_json
+  - intent: goodbye
+  - action: action_reply_from_json
+
+- story: multiple requirements questions
+  steps:
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+  - intent: ask_requirements_transferee
+  - action: action_reply_from_json
+
+- story: quick hello goodbye
+  steps:
+  - intent: greet
+  - action: action_reply_from_json
+  - intent: goodbye
+  - action: action_reply_from_json
+
+- story: admission schedule inquiry full
+  steps:
+  - intent: greet
+  - action: action_reply_from_json
+  - intent: ask_admission_start
+  - action: action_reply_from_json
+  - intent: ask_requirements_freshmen
+  - action: action_reply_from_json
+  - intent: ask_contact
+  - action: action_reply_from_json
+  - intent: thank_you
+  - action: action_reply_from_json
